@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Eph Dash launch poster</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Yellowtail&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  @page { size: letter; margin: 0; }
+  :root {
+    --paper: #f2e5c9;
+    --plum: #34064f;
+    --royal: #4b1478;
+    --gold: #e6a417;
+    --butter: #f6d77a;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { position: relative; width: 8.5in; height: 11in; overflow: hidden; background: var(--paper); color: var(--plum); font-family: "DM Mono", ui-monospace, monospace; }
+  .abs { position: absolute; }
+
+  /* paper grain over everything */
+  .grain { position: absolute; inset: 0; z-index: 50; pointer-events: none; mix-blend-mode: multiply; opacity: .5; }
+  .frame { inset: 0.36in; border: 2.5px solid var(--plum); z-index: 40; pointer-events: none; }
+
+  .meta { top: 0.62in; left: 0.72in; right: 0.72in; display: flex; justify-content: space-between; font-size: 9.5pt; letter-spacing: .18em; text-transform: uppercase; font-weight: 500; }
+
+  h1 { top: 0.92in; left: 0.66in; margin: 0; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 94pt; line-height: .9; letter-spacing: 0; text-transform: uppercase; color: var(--plum); text-shadow: 0.045in 0.045in 0 var(--gold); }
+  h1 .lc { text-transform: none; }
+
+  .script { top: 4.6in; left: 0.95in; font-family: Yellowtail, cursive; font-size: 54pt; line-height: 1; color: var(--royal); transform: rotate(-5deg); transform-origin: left center; z-index: 6; text-shadow: 0.03in 0.03in 0 var(--butter); white-space: nowrap; }
+
+  .sun { width: 4.3in; height: 4.3in; border-radius: 50%; background: var(--plum); left: 3.5in; top: 5.12in; }
+  .ring { width: 4.8in; height: 4.8in; border-radius: 50%; border: 2px solid var(--plum); left: 3.25in; top: 4.87in; }
+  .car { width: 3.75in; left: 0.85in; top: 6.1in; z-index: 5; }
+
+  .badge { width: 1.4in; height: 1.4in; border-radius: 50%; background: var(--gold); left: 6.55in; top: 4.85in; transform: rotate(9deg); display: grid; place-items: center; text-align: center; z-index: 7; color: var(--plum); }
+  .badge small { display: block; font-size: 8.5pt; letter-spacing: .14em; text-transform: uppercase; font-weight: 500; line-height: 1.25; }
+  .badge b { display: block; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 42pt; line-height: .95; }
+
+  .how { left: 5.2in; top: 7.25in; color: var(--paper); font-size: 10.5pt; line-height: 1.75; letter-spacing: .16em; text-transform: uppercase; z-index: 6; }
+  .how span { color: var(--butter); }
+
+  .scan { left: 0.72in; bottom: 0.72in; display: flex; align-items: flex-end; gap: 0.2in; z-index: 6; }
+  .scan img { width: 1.42in; height: 1.42in; display: block; }
+  .scan .t { font-size: 9pt; letter-spacing: .18em; text-transform: uppercase; line-height: 1.6; font-weight: 500; }
+  .scan .url { font-family: Anton, Impact, sans-serif; font-size: 21pt; letter-spacing: .02em; text-transform: none; line-height: 1.1; margin-top: 0.04in; }
+
+  .drive { right: 0.72in; bottom: 0.72in; text-align: right; z-index: 6; }
+  .drive .s { font-family: Yellowtail, cursive; font-size: 30pt; line-height: 1; color: var(--royal); }
+  .drive .t { font-size: 9pt; letter-spacing: .16em; text-transform: uppercase; line-height: 1.6; margin-top: 0.06in; font-weight: 500; }
+</style>
+</head>
+<body>
+<div class="page">
+  <svg class="grain" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+    <filter id="n"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .2  0 0 0 0 .1  0 0 0 0 .05  0 0 0 .55 0"/></filter>
+    <rect width="100%" height="100%" filter="url(#n)"/>
+  </svg>
+  <div class="abs frame"></div>
+
+  <div class="abs meta"><span>Eph Dash</span><span>Launching Tue · 12.08</span></div>
+
+  <h1 class="abs">Chipotle,<br>M<span class="lc">c</span>Donald’s<br>&amp; more</h1>
+  <div class="abs script">brought back to campus</div>
+
+  <div class="abs badge"><div><small>pay as<br>little as</small><b>$5</b></div></div>
+
+  <div class="abs ring"></div>
+  <div class="abs sun"></div>
+  <img class="abs car" src="../assets/logo.png" alt="">
+
+  <div class="abs how">
+    Join a run <span>—</span><br>
+    split the trip <span>—</span><br>
+    Venmo the driver <span>—</span><br>
+    meet at Paresky
+  </div>
+
+  <div class="abs scan">
+    <img src="qr.svg" alt="QR code to ephdash.netlify.app">
+    <div><div class="t">Scan to sign up</div><div class="url">ephdash.netlify.app</div></div>
+  </div>
+
+  <div class="abs drive">
+    <div class="s">Got a car?</div>
+    <div class="t">Get paid for the drive.<br>Post a run, riders chip in.</div>
+  </div>
+</div>
+</body>
+</html>

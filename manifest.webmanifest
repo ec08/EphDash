@@ -1,0 +1,14 @@
+{
+  "name": "Eph Dash",
+  "short_name": "Eph Dash",
+  "description": "Split carryout runs to Bennington, Pittsfield and nearby towns with Williams classmates who drive.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff8e6",
+  "theme_color": "#500082",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

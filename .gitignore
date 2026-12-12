@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Local tooling and build output
+.claude/
+site/
+
+# Large or private documents (the WSU pitch and print files)
+*.pdf
+pitch/
+
+# Never commit secrets
+.env
+.env.*
+supabase/.temp/

@@ -1,0 +1,6 @@
+{
+  "_about": "Places missing from OpenStreetMap. Add entries here, then rebuild places.js. c is food, store or local.",
+  "Bennington, VT": [
+    { "n": "Chipotle", "a": "106 Northside Drive, Bennington", "k": "mexican", "c": "food", "lat": 42.89485, "lon": -73.20358 }
+  ]
+}
